@@ -25,7 +25,7 @@ body {
 #progreso{
 -webkit-appearance: none;
 appearance: none;    
-width: 400px;
+width: 295px;
 height: 6px;
 border-radius: 5px;
  cursor: pointer;
@@ -49,49 +49,80 @@ border-radius: 5px;
   background: #ffffff; /* Color del botón */
   cursor: pointer;
 }
-
 #cancionUi {
- display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 13px;
-    border-radius: 100px;
-     margin-top: -300px;
-    color:white;
-    color:black;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;     /* todos los botones ocupan el mismo ancho */
+  justify-content: center;
+  gap: 10px;
+  width: 300px;             /* ajusta al ancho que quieras */
+  margin: 0 auto;           /* centra el contenedor horizontalmente */
+  width: 340px;          /* ancho de la tarjeta */
+  height: fit-content;   /* se ajusta al contenido */
+  margin: 40px auto;     /* centrado horizontalmente */
+  padding: 20px;
 
+  background: linear-gradient(135deg, #fca0e8, #e30892);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    border-radius: 24px;
 }
+
 
 #cancionUi button {
  display: flex;
     flex-direction: column;
-    min-height: auto;
+      
     align-items: center;
     justify-content:center;
-    gap: 13px;
+    gap: 2px;
     border-radius: 8px;
     color:white;
     background-color: rgba(0, 0, 0, 0.54);
+
+
+    
 
      
 }
 
 .reproductor-musica {
-display: flex;
-    flex-direction: column;
-    min-height:100vh;
-    gap:9px;
-    justify-content: center;
-      
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
 
+  width: 340px;          /* ancho de la tarjeta */
+  height: fit-content;   /* se ajusta al contenido */
+  margin: 40px auto;     /* centrado horizontalmente */
+  padding: 20px;
+
+  background: linear-gradient(135deg, #fca0e8, #c9a0fc);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
 .reproductor-musica button {
 
 padding: 3px 5px;
-  font-size: 15px;
+  font-size: 20px;
   border-radius: 60%;
   color:rgb(255, 255, 255);
   background-color: rgba(0, 0, 0, 0.602);
+}
+
+.personajes {
+  width: 126px;
+  height: auto;
+ 
+  
+}
+
+
+
+.imagenes {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+    width: 100%;      
+              
 }

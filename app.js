@@ -15,49 +15,88 @@ const botonAdelante = document.querySelector('.controles button.adelante')
 
 const canciones = [
     {
-        titulo: "Beggin'",
-        autor: "Maneskin",
-        fuente: "music/Beggin'.mp3"
+        titulo: "Apocalypse",
+        autor: "Cigarettes After Sex",
+        fuente: "music/Apocalypse.mp3"
     },
     {
-        titulo: "Cant Stop",
+        titulo: "brutal",
+        autor: "Olivia Rodrigo",
+        fuente: "music/brutal.mp3"
+    },
+    {
+        titulo: "Californication",
         autor: "Red Hot Chili Peppers",
-        fuente: "music/Can't Stop.mp3"
+        fuente: "music/Californication.mp3"
     },
     {
-        titulo: "Clint Eastwood",
-        autor: "Gorillaz",
-        fuente: "music/Clint Eastwood.mp3"
+        titulo: "Cinnamon Girl",
+        autor: "Lana Del Rey",
+        fuente: "music/Cinnamon Girl.mp3"
     },
     {
-        titulo: "Losing My Religion",
-        autor: "R.E.M.",
-        fuente: "music/Losing My Religion.mp3"
+        titulo: "Cry",
+        autor: "Cigarettes After Sex",
+        fuente: "music/Cry.mp3"
     },
     {
-        titulo: "Get Lucky",
-        autor: "Daft Punk",
-        fuente: "music/Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers].mp3"
+        titulo: "deja vu",
+        autor: "Olivia Rodrigo",
+        fuente: "music/deja vu.mp3"
     },
-
     {
-        titulo: "Feel Good Inc.",
-        autor: "Gorillaz",
-        fuente: "music/Feel Good Inc..mp3"
+        titulo: "End of Beginning",
+        autor: "Djo",
+        fuente: "music/End of Beginning.mp3"
     },
-
     {
-        titulo: "Hotel California",
-        autor: "Eagles",
-        fuente: "music/Hotel California - 2013 Remaster.mp3"
+        titulo: "Espresso",
+        autor: "Sabrina Carpenter",
+        fuente: "music/Espresso.mp3"
     },
-    
     {
-        titulo: "Jackie down the Line",
-        autor: "Fontaines D.C.",
-        fuente: "music/Jackie Down The Line - Fontaines D.C..mp3"
+        titulo: "I Wanna Be Yours",
+        autor: "Arctic Monkeys",
+        fuente: "music/I Wanna Be Yours.mp3"
+    },
+    {
+        titulo: "K.",
+        autor: "Cigarettes After Sex",
+        fuente: "music/K..mp3"
+    },
+    {
+        titulo: "Lies (feat. Lana Del Rey)",
+        autor: "Zach Bryan / Lana Del Rey",
+        fuente: "music/Lies (feat. Lana Del Rey).mp3"
+    },
+    {
+        titulo: "Please Please Please",
+        autor: "Sabrina Carpenter",
+        fuente: "music/Please Please Please.mp3"
+    },
+    {
+        titulo: "Summertime Sadness",
+        autor: "Lana Del Rey",
+        fuente: "music/Summertime Sadness.mp3"
+    },
+    {
+        titulo: "Sunsetz",
+        autor: "Cigarettes After Sex",
+        fuente: "music/Sunsetz.mp3"
+    },
+    {
+        titulo: "Young And Beautiful",
+        autor: "Lana Del Rey",
+        fuente: "music/Young And Beautiful.mp3"
+    },
+    {
+        titulo: "traitor",
+        autor: "Olivia Rodrigo",
+        fuente: "music/traitor.mp3"
     }
 ]
+
+console.log(canciones[7].titulo)
 
 let indiceCancionActual = 0
 
@@ -137,6 +176,11 @@ function listaCancion() {
                     menu.appendChild(bt)
 
 
+                      if(c.autor === "Sabrina Carpenter") {
+                           bt.style.color = "#b90e0e";
+                           }
+
+
    bt.addEventListener('click', () => {
   indiceCancionActual = i
   actualizarCancion()
@@ -181,8 +225,4 @@ indiceCancionActual = (indiceCancionActual + 1) % canciones.length
 actualizarCancion()
 reproducirCancion()
 })
-
-
-
-
 
