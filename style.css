@@ -13,10 +13,10 @@
 
 body {
     background-image: url('img/fondo.jpg');
-     background-size: cover;       /* Cubre todo el espacio sin deformarse */
-  background-position: center;  /* Centra la imagen */
-  background-repeat: no-repeat; /* Evita que se repita como mosaico */
-  background-attachment: fixed; /* Mantiene el fondo fijo al hacer scroll */
+     background-size: cover;       
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
   min-height: 100vh;
     color:rgb(255, 255, 255);
     background-color: rgba(225, 16, 225, 0.776);
@@ -53,20 +53,20 @@ border-radius: 5px;
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #ffffff; /* Color del botón */
+  background: #ffffff; 
   cursor: pointer;
 }
 #cancionUi {
   display: flex;
   flex-direction: column;
-  align-items: stretch;     /* todos los botones ocupan el mismo ancho */
+  align-items: stretch;     
   justify-content: center;
   gap: 10px;
-  width: 300px;             /* ajusta al ancho que quieras */
-  margin: 0 auto;           /* centra el contenedor horizontalmente */
-  width: 340px;          /* ancho de la tarjeta */
-  height: fit-content;   /* se ajusta al contenido */
-  margin: 40px auto;     /* centrado horizontalmente */
+  width: 300px;          
+  margin: 0 auto;          
+  width: 340px;         
+  height: fit-content;  
+  margin: 40px auto;    
   padding: 20px;
 
 background: linear-gradient(135deg, rgba(252, 160, 232, 0.4), rgba(227, 8, 146, 0.2));
@@ -99,9 +99,9 @@ background: linear-gradient(135deg, rgba(252, 160, 232, 0.4), rgba(227, 8, 146, 
   flex-direction: column;
   gap: 9px;
 
-  width: 340px;          /* ancho de la tarjeta */
-  height: fit-content;   /* se ajusta al contenido */
-  margin: 40px auto;     /* centrado horizontalmente */
+  width: 340px;         
+  height: fit-content;   
+  margin: 40px auto;    
   padding: 20px;
 
   background: linear-gradient(135deg, #fca0e8b3, #c9a0fcb3 );
