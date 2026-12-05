@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+      font-family: "JetBrains Mono", monospace;
+      
+
+}
+
+body {
+    color:rgb(255, 255, 255);
+    background-color: rgba(225, 16, 225, 0.776);
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+    width:100%;
+     flex-direction: column
+}
+ 
+#progreso{
+-webkit-appearance: none;
+appearance: none;    
+width: 400px;
+height: 6px;
+border-radius: 5px;
+ cursor: pointer;
+   background: linear-gradient(
+    to right, 
+    #601078 0%, 
+    #ff1bce var(--progreso, 0%), 
+    #37012e var(--progreso, 0%), 
+    #4f0141 100%
+  );
+
+
+}
+
+#progreso::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff; /* Color del botón */
+  cursor: pointer;
+}
+
+#cancionUi {
+ display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    border-radius: 100px;
+     margin-top: -300px;
+    color:white;
+    color:black;
+
+}
+
+#cancionUi button {
+ display: flex;
+    flex-direction: column;
+    min-height: auto;
+    align-items: center;
+    justify-content:center;
+    gap: 13px;
+    border-radius: 8px;
+    color:white;
+    background-color: rgba(0, 0, 0, 0.54);
+
+     
+}
+
+.reproductor-musica {
+display: flex;
+    flex-direction: column;
+    min-height:100vh;
+    gap:9px;
+    justify-content: center;
+      
+
+}
+
+.reproductor-musica button {
+
+padding: 3px 5px;
+  font-size: 15px;
+  border-radius: 60%;
+  color:rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0.602);
+}
