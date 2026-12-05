@@ -134,3 +134,8 @@ padding: 3px 5px;
     width: 100%;      
               
 }
+
+
+#brianna {
+  transform: translateX(160px)
+}
