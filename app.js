@@ -13,6 +13,8 @@ const botonReproducirPausar = document.querySelector('.controles button.boton-re
 const botonAtras = document.querySelector('.controles button.atras')
 const botonAdelante = document.querySelector('.controles button.adelante')
 
+const erenSonido = new Audio('sound/eren-yeager-scream.mp3');
+const eren = document.getElementById('eren')
 const canciones = [
     {
         titulo: "Apocalypse",
@@ -226,3 +228,10 @@ actualizarCancion()
 reproducirCancion()
 })
 
+eren.addEventListener('click', function(){
+
+erenSonido.play()
+
+
+
+})
